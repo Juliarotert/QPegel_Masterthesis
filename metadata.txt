@@ -1,5 +1,5 @@
 [general]
-name=QPegel
+name=QPegel MT
 description=View Hydrological Sensor Data from PEGELONLINE in Real-Time
 about=A QGIS plugin for interactive hydrological sensor station discovery via PEGELONLINE Dict-API and push-based, real-time data visualization using EDIS.
  See https://www.itzbund.de/DE/itloesungen/egovernment/echtzeitdateninfrastruktur/edis.html for details about the EDIS project.
